@@ -1,1 +1,2 @@
-Welcome to the couvOeufFirmware wiki!
+# Bienvenue !
+Dans ce wiki, vous aller tout savoir...
